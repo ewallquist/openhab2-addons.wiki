@@ -23,5 +23,5 @@ Second step to be able to control some settings of the lawnmower.
 * Next Area to cut (bit complicated, two elements, one a list with areas representing size (10 places, 1 slot for each 10%)) and one a value that tells which position in the list the mower is going to.
 
 ... tbc
-# Volvo
+# Volvo (canceled, seems to be someone working on it)
 # SRV
