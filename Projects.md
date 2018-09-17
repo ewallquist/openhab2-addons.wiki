@@ -25,3 +25,24 @@ Second step to be able to control some settings of the lawnmower.
 ... tbc
 # Volvo (canceled, seems to be someone working on it)
 # SRV
+Found a way to get information for a specific address.
+Will assume there is only one address to check, will need three different items:
+* Restavfall
+* Sortera hemma, fyrfack kärl 1
+* Sortera hemma, fyrfack kärl 2
+
+Svaret kommer iform av en html-sida:
+`
+<div class="collectDescr type-2 clearfix">
+<h3>Sortera hemma, fyrfack k&#228;rl 1</h3>
+                    <p>Varannan vecka j&#228;mn fredag</p>
+                    <ul class="upcommingPickups">
+                        <li>fredag 21 sep</li>
+                        <li>fredag 05 okt</li>
+                        <li>fredag 19 okt</li>
+                        <li>fredag 02 nov</li>
+                    </ul>
+                </div>
+`
+
+
