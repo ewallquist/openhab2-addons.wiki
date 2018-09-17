@@ -32,17 +32,15 @@ Will assume there is only one address to check, will need three different items:
 * Sortera hemma, fyrfack kärl 2
 
 Svaret kommer iform av en html-sida:
-`
+
 <div class="collectDescr type-2 clearfix">
 <h3>Sortera hemma, fyrfack k&#228;rl 1</h3>
-                    <p>Varannan vecka j&#228;mn fredag</p>
-                    <ul class="upcommingPickups">
+                   <p>Varannan vecka j&#228;mn fredag</p>
+                   <ul class="upcommingPickups">
                         <li>fredag 21 sep</li>
                         <li>fredag 05 okt</li>
                         <li>fredag 19 okt</li>
                         <li>fredag 02 nov</li>
                     </ul>
                 </div>
-`
-
 
