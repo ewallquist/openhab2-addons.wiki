@@ -44,3 +44,10 @@ Svaret kommer iform av en html-sida:
                     </ul>
                 </div>
 
+## How to get the cURL command with chrome:
+
+In chrome open "Developer Tools" and start recording. Open the page. In the namelist select the line containing the relevant information. Right click on it and select "Save as HAR with content"
+Open the file in a texteditor and copy everything.
+Goto the page [har-to-curl](https://mattcg.github.io/har-to-curl/) and paste the HAR-text in the left box. After a while there will be a number of cURL-examples in the right window. 
+Hopefully one of them works
+
